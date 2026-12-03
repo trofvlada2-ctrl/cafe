@@ -5,10 +5,17 @@
   margin: 0;
   padding: 0;
 }
+
 body {
   font-family: "Inter", sans-serif;
   color: #282d29;
   background-color: #ffffff;
+}
+
+.container {
+  max-width: 960px;
+  width: 100%;
+  margin: 0 auto;
 }
 
 .site-header {
@@ -18,9 +25,8 @@ body {
 }
 
 .header-inner {
-  max-width: 1200px;
+  width: 100%;
   min-height: 75px;
-  margin: 0 auto;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -62,6 +68,7 @@ body {
   color: #506b56;
 }
 
+/* ===== ABOUT (ПРО НАС) ===== */
 .about-section {
   width: 100%;
   background-color: #f5f6f2;
@@ -69,9 +76,8 @@ body {
 }
 
 .about-inner {
-  max-width: 1200px;
+  width: 100%;
   min-height: 304px;
-  margin: 0 auto;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -80,8 +86,8 @@ body {
 .about-greeting {
   display: flex;
   flex-direction: column;
-  width: 620px;
-  max-width: 100%;
+  max-width: 620px;
+  width: 100%;
   min-height: 192px;
   gap: 24px;
 }
@@ -95,8 +101,7 @@ body {
 }
 
 .about-title {
-  width: 620px;
-  max-width: 100%;
+  width: 100%;
   min-height: 52px;
   font-family: "Inter", sans-serif;
   font-size: 44px;
@@ -107,8 +112,7 @@ body {
 }
 
 .about-desc {
-  width: 620px;
-  max-width: 100%;
+  width: 100%;
   min-height: 52px;
   font-family: "Inter", sans-serif;
   font-size: 16px;
@@ -148,9 +152,7 @@ body {
 }
 
 .features-inner {
-  width: 960px;
-  max-width: 100%;
-  margin: 0 auto;
+  width: 100%;
   display: flex;
   flex-direction: column;
   gap: 24px;
@@ -207,10 +209,8 @@ body {
 }
 
 .contacts-inner {
-  width: 960px;
-  max-width: 100%;
+  width: 100%;
   min-height: 207px;
-  margin: 0 auto;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -218,8 +218,7 @@ body {
 }
 
 .contacts-title {
-  width: 960px;
-  max-width: 100%;
+  width: 100%;
   min-height: 34px;
   font-family: "Inter", sans-serif;
   font-size: 26px;
@@ -275,10 +274,8 @@ body {
 }
 
 .gallery-inner {
-  width: 960px;
-  max-width: 100%;
+  width: 100%;
   min-height: 394px;
-  margin: 0 auto;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -286,8 +283,7 @@ body {
 }
 
 .gallery-title {
-  width: 960px;
-  max-width: 100%;
+  width: 100%;
   min-height: 34px;
   font-family: "Inter", sans-serif;
   font-size: 26px;
@@ -326,10 +322,8 @@ body {
 }
 
 .more-inner {
-  width: 960px;
-  max-width: 100%;
+  width: 100%;
   min-height: 365px;
-  margin: 0 auto;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -337,8 +331,7 @@ body {
 }
 
 .more-title {
-  width: 960px;
-  max-width: 100%;
+  width: 100%;
   min-height: 34px;
   font-family: "Inter", sans-serif;
   font-size: 26px;
@@ -406,9 +399,7 @@ body {
 }
 
 .footer-inner {
-  width: 960px;
-  max-width: 100%;
-  margin: 0 auto;
+  width: 100%;
   display: flex;
   flex-direction: column;
   gap: 32px;
@@ -604,6 +595,7 @@ body {
   .gallery-title,
   .more-title {
     width: 100%;
+    max-width: 100%;
     min-height: auto;
   }
 
